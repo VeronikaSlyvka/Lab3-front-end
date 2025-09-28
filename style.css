@@ -1,0 +1,7 @@
+.url{
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 50px;
+}
