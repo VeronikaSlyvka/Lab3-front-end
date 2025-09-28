@@ -1,0 +1,98 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    max-width: 800px;
+    background-color: white;
+    border: 2px solid #ccc;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Row */
+.top-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.top-left {
+    flex: 40%;
+    height: 200px;
+    background-color: #6b9bd2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+.top-right {
+    flex: 60%;
+    height: 200px;
+    background-color: #a8d0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 24px;
+}
+
+/* Bottom Row */
+.bottom-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.bottom-left {
+    flex: 1;
+    height: 100px;
+    background-color: #4a90e2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+.bottom-right {
+    flex: 1;
+    height: 100px;
+    background-color: #f5f56b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    font-size: 24px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .top-row {
+        flex-direction: column;
+    }
+    
+    .top-left,
+    .top-right {
+        flex: 1;
+    }
+    
+    .container {
+        width: 95%;
+    }
+}
