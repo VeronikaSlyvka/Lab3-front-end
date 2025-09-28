@@ -80,19 +80,3 @@ body {
     color: #333;
     font-size: 24px;
 }
-
-/* Responsive design */
-@media (max-width: 768px) {
-    .top-row {
-        flex-direction: column;
-    }
-    
-    .top-left,
-    .top-right {
-        flex: 1;
-    }
-    
-    .container {
-        width: 95%;
-    }
-}
